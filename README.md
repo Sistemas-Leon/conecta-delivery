@@ -32,7 +32,9 @@ Abre `http://localhost:8000`. Sin configurar Supabase, la app mostrará la panta
 
 ## Publicación
 
-Es un sitio estático y puede alojarse en GitHub Pages u otro hosting estático. Configura la URL de la aplicación y la clave pública de Supabase antes de invitar a usuarios. Para GitHub Pages, agrega la dirección `https://<usuario>.github.io/<repositorio>/` a las URL permitidas de Supabase.
+El workflow `.github/workflows/deploy-pages.yml` publica automáticamente en GitHub Pages al actualizar `main`. Habilita Pages con **Settings → Pages → Build and deployment → Source: GitHub Actions** si aún no está activado. En cuentas gratuitas, Pages normalmente requiere que el repositorio sea público; no cambies la visibilidad sin confirmar que el código puede hacerse público.
+
+Antes de invitar usuarios, configura la URL de la aplicación y la clave pública de Supabase. Agrega la dirección `https://<usuario>.github.io/<repositorio>/` a las URL permitidas de Supabase.
 
 ## Alcance inicial
 
